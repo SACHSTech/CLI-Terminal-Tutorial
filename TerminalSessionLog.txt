@@ -1,0 +1,290 @@
+Terminal Temple
+
+Online UNIX terminal simulator (bash, shell, zsh - Linux, Mac, BSD)
+
+Copyright © 2023 Niklas Wenzel (Imprint | Privacy Policy)
+
+Start typing your commands into the command line / console.To print available commands, type "help" and press Enter.
+
+Learn how to use the terminal.
+
+terminal@terminal-temple ~ $ pwd
+/home/terminal
+terminal@terminal-temple ~ $ ls
+Classes         Downloads       Pictures
+Documents       Music
+terminal@terminal-temple ~ $ mkdir Classes
+mkdir: Classes: File exists
+terminal@terminal-temple ~ $ cd Classes
+terminal@terminal-temple Classes $ ls
+CourseCodes
+terminal@terminal-temple Classes $ rm -r CourseCodes
+terminal@terminal-temple Classes $ ls
+terminal@terminal-temple Classes $ mkdir SCH4UE
+terminal@terminal-temple Classes $ mkdir SPH4U1
+terminal@terminal-temple Classes $ mkdir TEJ4M1
+terminal@terminal-temple Classes $ ls
+SCH4UE          SPH4U1          TEJ4M1
+terminal@terminal-temple Classes $ cd ../Music
+terminal@terminal-temple Music $ mkdir Ed Sheeran
+terminal@terminal-temple Music $ mkdir Taylor Swift
+terminal@terminal-temple Music $ mkdir Justin Timberlake
+terminal@terminal-temple Music $ mkdir Rihanna
+terminal@terminal-temple Music $ mkdir Lady ///gaga
+terminal@terminal-temple Music $ rm Lady ///gaga
+rm: Lady: is a directory
+terminal@terminal-temple Music $ rm -r Lady ///gaga
+terminal@terminal-temple Music $ mkdir Lady Gaga
+terminal@terminal-temple Music $ mkdir The Rolling Stones
+terminal@terminal-temple Music $ mkdir The Beatles
+mkdir: The: File exists
+terminal@terminal-temple Music $ ls
+Ed              Lady            Taylor
+Justin          Rihanna         The
+terminal@terminal-temple Music $ rm -r The
+terminal@terminal-temple Music $ mkdir TheRollingStones
+terminal@terminal-temple Music $ mkdir TheBeatles
+terminal@terminal-temple Music $ rm -r Ed
+terminal@terminal-temple Music $ rm -r Lady
+terminal@terminal-temple Music $ rm -r Taylor
+terminal@terminal-temple Music $ rm -r Justin
+terminal@terminal-temple Music $ mkdir EdSheeran
+terminal@terminal-temple Music $ mkdir TaylorSwift
+terminal@terminal-temple Music $ mkdir JustinTimberlake
+terminal@terminal-temple Music $ mkdir LadyGaga
+terminal@terminal-temple Music $ ls
+EdSheeran         LadyGaga          TaylorSwift       TheRollingStones
+JustinTimberlake  Rihanna           TheBeatles
+terminal@terminal-temple Music $ mkdir Drake
+terminal@terminal-temple Music $ mkdir LedZeppelin
+terminal@terminal-temple Music $ mkdir Beyonce
+terminal@terminal-temple Music $ cd ..
+terminal@terminal-temple ~ $ rm -r Music
+terminal@terminal-temple ~ $ mkdir Music
+terminal@terminal-temple ~ $ cd Music
+terminal@terminal-temple Music $ mkdir "Ed Sheeran"
+terminal@terminal-temple Music $ mkdir "Lady Gaga"
+terminal@terminal-temple Music $ mkdir "Taylor Swift"
+terminal@terminal-temple Music $ mkdir "The Rolling Stones"
+terminal@terminal-temple Music $ mkdir "Justin Timberlake"
+terminal@terminal-temple Music $ mkdir Rihanna
+terminal@terminal-temple Music $ mkdir Beyonce
+terminal@terminal-temple Music $ mkdir "The Beatles"
+terminal@terminal-temple Music $ mkdir Drake
+terminal@terminal-temple Music $ mkdir "Led Zeppelin"
+terminal@terminal-temple Music $ ls
+Beyonce             Lady Gaga           The Beatles
+Drake               Led Zeppelin        The Rolling Stones
+Ed Sheeran          Rihanna
+Justin Timberlake   Taylor Swift
+terminal@terminal-temple Music $ cd ../Pictures
+terminal@terminal-temple Pictures $ mkdir "Tokyo, Japan"
+terminal@terminal-temple Pictures $ mkdir "New York City, NY, USA"
+terminal@terminal-temple Pictures $ ls
+New York City, NY, USA  Tokyo, Japan
+terminal@terminal-temple Pictures $ cd ../Movies
+cd: no such file or directory: ../Movies
+terminal@terminal-temple Pictures $ cd ..
+terminal@terminal-temple ~ $ ls
+Classes         Downloads       Pictures
+Documents       Music
+terminal@terminal-temple ~ $ cd ..
+terminal@terminal-temple home $ ls
+terminal
+terminal@terminal-temple home $ cd ~
+terminal@terminal-temple ~ $ mkdir Movies
+terminal@terminal-temple ~ $ cd Movies
+terminal@terminal-temple Movies $ mkdir "The Super Mario Bros Movie (2023)"
+terminal@terminal-temple Movies $ mkdir "Puss in Boots: The Last Wish (2022)"
+terminal@terminal-temple Movies $ mkdir "Detective Pikachu (2019)"
+terminal@terminal-temple Movies $ mkdir "WALL-E (2008)"
+terminal@terminal-temple Movies $ mkdir "The Prince of Egypt (1998)"
+terminal@terminal-temple Movies $ cd..
+Unsupported command: cd..
+terminal@terminal-temple Movies $ ls Documents
+ls: Documents: No such file or directory
+terminal@terminal-temple Movies $ cd ..
+terminal@terminal-temple ~ $ ls Documents
+empty-file.txt                 plan-for-world-domination.txt
+terminal@terminal-temple ~ $ cat plan-for-world-domination.txt
+cat: plan-for-world-domination.txt: No such file or directory
+terminal@terminal-temple ~ $ cd Documents
+terminal@terminal-temple Documents $ cat plan-for-world-domination.txt
+1. Gather a team of highly trained hamsters.
+2. Train the hamsters in advanced tactics and strategy.
+3. Outfit the hamsters with tiny suits of armor and laser guns.
+4. Use the hamsters to infiltrate the governments of major world powers.
+terminal@terminal-temple Documents $ cd ..
+terminal@terminal-temple ~ $ ls Downloads
+terminal@terminal-temple ~ $ -a
+Unsupported command: -a
+terminal@terminal-temple ~ $ ls -la
+total 8
+drwxr-xr-x   8 terminal  staff  256 Feb 25 01:18 PM .
+drwxr-xr-x   3 terminal  staff   96 Feb 25 01:18 PM ..
+drwxr-xr-x   5 terminal  staff  160 Feb 25 01:40 PM Classes
+drwxr-xr-x   5 terminal  staff  160 Feb 25 01:18 PM Documents
+drwxr-xr-x   3 terminal  staff   96 Feb 25 01:18 PM Downloads
+drwxr-xr-x   7 terminal  staff  224 Feb 25 02:04 PM Movies
+drwxr-xr-x  12 terminal  staff  384 Feb 25 02:01 PM Music
+drwxr-xr-x   4 terminal  staff  128 Feb 25 01:18 PM Pictures
+terminal@terminal-temple ~ $ ls -a
+.               Classes         Downloads       Music
+..              Documents       Movies          Pictures
+terminal@terminal-temple ~ $ cd Documents
+terminal@terminal-temple Documents $ ls -la
+total 4
+drwxr-xr-x  5 terminal  staff  160 Feb 25 01:18 PM .
+drwxr-xr-x  8 terminal  staff  256 Feb 25 01:18 PM ..
+drwxr-xr-x  3 terminal  staff   96 Feb 25 01:18 PM .cryptoKeys
+-rwxr--r--  1 terminal  staff    0 Feb 25 01:18 PM empty-file.txt
+-rwxr--r--  1 terminal  staff  238 Feb 25 01:18 PM plan-for-world-domination.txt
+terminal@terminal-temple Documents $ cat .cryptoKeys
+cat: .cryptoKeys: Is a directory
+terminal@terminal-temple Documents $ cd .cryptoKeys
+terminal@terminal-temple .cryptoKeys $ ls
+wallet.txt
+terminal@terminal-temple .cryptoKeys $ cat wallet.txt
+-----BEGIN PGP PUBLIC KEY BLOCK-----
+Comment: ABAF 11C6 5A29 70B1 30AB  E3C4 79BE 3E43 0041 1886
+
+xsBNBE55CJIBCACkn+aOLmsaq1ejUcXCAOXkO3w7eiLqjR/ziTL2KZ30p7bxP8cT
+UXvfM7fwE7EnqCCkji25x2xsoKXB8AlUswIEYUFCOupj2BOsVmJ/rKZW7fCvKTOK
++BguKjebDxNbgmif39bfSnHDWrW832f5HrYmZn7a/VySDQFdul8Gl/R6gs6PHJbg
+jjt+K7Px6cQVMVNvY/VBWdvA1zckO/4h6gf3kWWZN+Wlq8wv/pxft8QzNFgweH9o
+5bj4tnQ+wMCLCLiDsgEuVawoOAkg3dRMugIUoiKoBKw7b21q9Vjp4jezRvciC6Ys
+4kGUSFG1ZjIn3MpY3f3xZ3yuYwrxQ8JcA7KTABEBAAHOwE0ETnkIkgEIAN+ybgD0
+IlgKRPJ3eksafd+KORseBWwxUy3GH0yAg/4jZCsfHZ7jpbRKzxNTKW1kE6ClSqeh
+UsuXT5Vc1eh6079erN3y+JNxl6zZPC9v+5GNyc28qSfNejt4wmwa/y86T7oQfgo7
+7o8Gu/aO/xzOjw7jSDDR3u9p/hFVtsqzptxZzvs3hVaiLS+0mar9qYZheaCUqOXO
+KVo38Vg5gkOhMEwKvZs9x3fINU/t8ckxOHq6KiLap5Bq87XP0ZJsCaMBwdLYhOFx
+AiEVtlzwyo3DvMplIahqqNELb71YDhpMq/Hu+42oR3pqASCPLfO/0GUSdAGXJVhv
+7L7ng02ETSBmVOUAEQEAAcLAdgQYAQIACQUCTnkIkgIbDAAhCRB5vj5DAEEYhhYh
+BKuvEcZaKXCxMKvjxHm+PkMAQRiG6hsH/0WLUZUbmqc+rXhLRYpgRbc3z3Uvfstp
+eYOH3vuv+PZ3Jk6hgiJXivHprq6uGr1RtyA3D+R7TVM0zjLsSFb+UWfElBdIyN2x
+cZxv0fBR68OTYUxXWH2CQcuWpFSVOmNV1DBMH3Ax3htaFmzHJtOcaHqjx0LAERoY
+2wexIFg7zU5etMT99xkSAoJ4pbbF0pGJrO7oy7lYtTqAHLac5zqgvbMolmMAJ+WV
+DMHHn7rPY3hKPQkE6hvPhFHYksSUwRyQxt2pshL5z6fTYi0yYI5GBqR/viT5MRtp
+nHdlNUeeG+pCpqdnPWLgjkjAcnGRSxgt12BivKVkf4zA0OUHm7cjXfw=
+=HpqG
+-----END PGP PUBLIC KEY BLOCK-----
+terminal@terminal-temple .cryptoKeys $ cd ../..
+terminal@terminal-temple ~ $ ls -la Downloads
+total 3
+drwxr-xr-x  3 terminal  staff   96 Feb 25 01:18 PM .
+drwxr-xr-x  8 terminal  staff  256 Feb 25 01:18 PM ..
+-rwxr--r--  1 terminal  staff  142 Feb 25 01:18 PM .biggest-secret.txt
+terminal@terminal-temple ~ $ cd Downloads
+terminal@terminal-temple Downloads $ cat .biggest-secret.txt
+My pasta recipe
+===============
+
+1. Boil water.
+2. Add pasta.
+3. Add sauce.
+4. Add cheese.
+5. Add salt and pepper.
+6. Stir.
+7. Serve.
+
+Yummy!
+terminal@terminal-temple Downloads $ cd ..
+terminal@terminal-temple ~ $ mkdir Hacking
+terminal@terminal-temple ~ $ cd Hacking
+terminal@terminal-temple Hacking $ touch money.txt
+terminal@terminal-temple Hacking $ cd ..
+terminal@terminal-temple ~ $ ls -la Documents/.cryptoKeys
+total 5
+drwxr-xr-x  3 terminal  staff    96 Feb 25 01:18 PM .
+drwxr-xr-x  5 terminal  staff   160 Feb 25 01:18 PM ..
+-rwxr--r--  1 terminal  staff  1301 Feb 25 01:18 PM wallet.txt
+terminal@terminal-temple ~ $ cp Documents/.cryptoKeys Hacking/money.txt
+cp: Documents/.cryptoKeys is a directory (not copied).
+terminal@terminal-temple ~ $ cp Documents/.cryptoKeys/wallet.txt Hacking/money.txt
+terminal@terminal-temple ~ $ cat Hacking/money.txt
+-----BEGIN PGP PUBLIC KEY BLOCK-----
+Comment: ABAF 11C6 5A29 70B1 30AB  E3C4 79BE 3E43 0041 1886
+
+xsBNBE55CJIBCACkn+aOLmsaq1ejUcXCAOXkO3w7eiLqjR/ziTL2KZ30p7bxP8cT
+UXvfM7fwE7EnqCCkji25x2xsoKXB8AlUswIEYUFCOupj2BOsVmJ/rKZW7fCvKTOK
++BguKjebDxNbgmif39bfSnHDWrW832f5HrYmZn7a/VySDQFdul8Gl/R6gs6PHJbg
+jjt+K7Px6cQVMVNvY/VBWdvA1zckO/4h6gf3kWWZN+Wlq8wv/pxft8QzNFgweH9o
+5bj4tnQ+wMCLCLiDsgEuVawoOAkg3dRMugIUoiKoBKw7b21q9Vjp4jezRvciC6Ys
+4kGUSFG1ZjIn3MpY3f3xZ3yuYwrxQ8JcA7KTABEBAAHOwE0ETnkIkgEIAN+ybgD0
+IlgKRPJ3eksafd+KORseBWwxUy3GH0yAg/4jZCsfHZ7jpbRKzxNTKW1kE6ClSqeh
+UsuXT5Vc1eh6079erN3y+JNxl6zZPC9v+5GNyc28qSfNejt4wmwa/y86T7oQfgo7
+7o8Gu/aO/xzOjw7jSDDR3u9p/hFVtsqzptxZzvs3hVaiLS+0mar9qYZheaCUqOXO
+KVo38Vg5gkOhMEwKvZs9x3fINU/t8ckxOHq6KiLap5Bq87XP0ZJsCaMBwdLYhOFx
+AiEVtlzwyo3DvMplIahqqNELb71YDhpMq/Hu+42oR3pqASCPLfO/0GUSdAGXJVhv
+7L7ng02ETSBmVOUAEQEAAcLAdgQYAQIACQUCTnkIkgIbDAAhCRB5vj5DAEEYhhYh
+BKuvEcZaKXCxMKvjxHm+PkMAQRiG6hsH/0WLUZUbmqc+rXhLRYpgRbc3z3Uvfstp
+eYOH3vuv+PZ3Jk6hgiJXivHprq6uGr1RtyA3D+R7TVM0zjLsSFb+UWfElBdIyN2x
+cZxv0fBR68OTYUxXWH2CQcuWpFSVOmNV1DBMH3Ax3htaFmzHJtOcaHqjx0LAERoY
+2wexIFg7zU5etMT99xkSAoJ4pbbF0pGJrO7oy7lYtTqAHLac5zqgvbMolmMAJ+WV
+DMHHn7rPY3hKPQkE6hvPhFHYksSUwRyQxt2pshL5z6fTYi0yYI5GBqR/viT5MRtp
+nHdlNUeeG+pCpqdnPWLgjkjAcnGRSxgt12BivKVkf4zA0OUHm7cjXfw=
+=HpqG
+-----END PGP PUBLIC KEY BLOCK-----
+terminal@terminal-temple ~ $ cd Hacking
+terminal@terminal-temple Hacking $ touch blackmail.txt
+terminal@terminal-temple Hacking $ cp ../Downloads/.biggest-secret.txt blacmail.txt
+terminal@terminal-temple Hacking $ ls blackmail.txt
+blackmail.txt
+terminal@terminal-temple Hacking $ cat blackmail.txt
+terminal@terminal-temple Hacking $ ls
+blackmail.txt   blacmail.txt    money.txt
+terminal@terminal-temple Hacking $ rm blacmail.txt
+terminal@terminal-temple Hacking $ cp ../Downloads/.biggest-secret.txt blackmail.txt
+terminal@terminal-temple Hacking $ ls
+blackmail.txt   money.txt
+terminal@terminal-temple Hacking $ cat blackmail.txt
+My pasta recipe
+===============
+
+1. Boil water.
+2. Add pasta.
+3. Add sauce.
+4. Add cheese.
+5. Add salt and pepper.
+6. Stir.
+7. Serve.
+
+Yummy!
+terminal@terminal-temple Hacking $ cd ..
+terminal@terminal-temple ~ $ find ~/
+~//
+~//Classes
+~//Classes/SCH4UE
+~//Classes/SPH4U1
+~//Classes/TEJ4M1
+~//Documents
+~//Documents/.cryptoKeys
+~//Documents/.cryptoKeys/wallet.txt
+~//Documents/empty-file.txt
+~//Documents/plan-for-world-domination.txt
+~//Downloads
+~//Downloads/.biggest-secret.txt
+~//Hacking
+~//Hacking/blackmail.txt
+~//Hacking/money.txt
+~//Movies
+~//Movies/Detective Pikachu (2019)
+~//Movies/Puss in Boots: The Last Wish (2022)
+~//Movies/The Prince of Egypt (1998)
+~//Movies/The Super Mario Bros Movie (2023)
+~//Movies/WALL-E (2008)
+~//Music
+~//Music/Beyonce
+~//Music/Drake
+~//Music/Ed Sheeran
+~//Music/Justin Timberlake
+~//Music/Lady Gaga
+~//Music/Led Zeppelin
+~//Music/Rihanna
+~//Music/Taylor Swift
+~//Music/The Beatles
+~//Music/The Rolling Stones
+~//Pictures
+~//Pictures/New York City, NY, USA
+~//Pictures/Tokyo, Japan
+terminal@terminal-temple ~ $ 
